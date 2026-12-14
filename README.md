@@ -21,7 +21,7 @@
 
 <!-- BEGIN PCEP_CERTIFICATION -->
 <div align="center">
-<a href="https://www.credly.com/badges/baf1b502-e3c6-4101-84ef-b4b5a9da013d/public_url"><img src="https://images.credly.com/images/94d0811d-8fed-47e5-acc8-50b69342a9a4/twitter_thumb_201604_pcep-30-02-badge.png" width="144" alt="PCEP – Certified Entry-Level Python Programmer (PCEP-30-02)" /></a>
+<img src="https://images.credly.com/images/94d0811d-8fed-47e5-acc8-50b69342a9a4/twitter_thumb_201604_pcep-30-02-badge.png" width="144" alt="PCEP – Certified Entry-Level Python Programmer (PCEP-30-02)" />
 </div>
 <!-- END PCEP_CERTIFICATION -->
 
