@@ -2,7 +2,7 @@
 
 <img src="assets/terminal-profile-v6.svg" width="100%" alt="Vuki73 terminal style profile" />
 
-<img src="https://komarev.com/ghpvc/?username=Vuki73-profile-20261216&amp;base=10234&amp;color=0369a1&amp;style=for-the-badge&amp;label=+" height="44" alt="Vuki73 · Counter" />
+<img src="https://komarev.com/ghpvc/?username=Vuki73-profile-20261216&amp;base=10234&amp;color=0369a1&amp;style=for-the-badge&amp;label=+" width="141" height="44" alt="Vuki73 · Counter" />
 
 </div>
 
