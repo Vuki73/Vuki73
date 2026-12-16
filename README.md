@@ -2,7 +2,7 @@
 
 <img src="assets/terminal-profile-v6.svg" width="100%" alt="Vuki73 terminal style profile" />
 
-<img src="https://komarev.com/ghpvc/?username=Vuki73-profile-20261216&amp;base=10234&amp;color=blue&amp;style=for-the-badge&amp;label=PROFILE%20VIEWS%20%28START%2010%2C235%29" alt="Profilaufrufe von Vuki73 mit Startwert 10.235" />
+<img src="https://komarev.com/ghpvc/?username=Vuki73-profile-20261216&amp;base=10234&amp;color=51c2ff&amp;style=for-the-badge&amp;label=%3E_%20VUKI73%20%2F%20COUNTER" alt="Vuki73 · Counter" />
 
 </div>
 
