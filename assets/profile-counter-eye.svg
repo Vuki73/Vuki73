@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="42" viewBox="0 0 166 42" role="img" aria-label="Profilzähler">
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#132c43"/><stop offset="1" stop-color="#0b1321"/></linearGradient>
+    <radialGradient id="iris"><stop stop-color="#f0fcff"/><stop offset=".45" stop-color="#61e9ff"/><stop offset="1" stop-color="#1684da"/></radialGradient>
+  </defs>
+  <path d="M166 0H12Q0 0 0 12V30Q0 42 12 42H166Z" fill="url(#bg)"/>
+  <g transform="translate(24 21)">
+    <circle r="16" stroke="#315979" fill="#081727"/>
+    <path d="M-12 0Q0-15 12 0Q0 15-12 0Z" fill="#102c45" stroke="#78d8ff" stroke-width="1.5"/>
+    <circle r="5" fill="url(#iris)"/><circle r="2.3" fill="#071624"/><circle cx="1.6" cy="-1.8" r="1.1" fill="white"/>
+    <path d="M-5-15A16 16 0 0 1 11-11M5 15A16 16 0 0 1-11 11" fill="none" stroke="#68d9ff" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <text x="49" y="26" fill="#c4ecff" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="13" font-weight="700" letter-spacing="1">PROFILZÄHLER</text>
+</svg>
