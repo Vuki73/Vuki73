@@ -2,6 +2,8 @@
 
 <img src="assets/terminal-profile-v6.svg" width="100%" alt="Vuki73 terminal style profile" />
 
+<img src="https://komarev.com/ghpvc/?username=Vuki73&amp;color=blue&amp;style=for-the-badge&amp;label=PROFILE%20VIEWS" alt="Profilaufrufe von Vuki73" />
+
 </div>
 
 
